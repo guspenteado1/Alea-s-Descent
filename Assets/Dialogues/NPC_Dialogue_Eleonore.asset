@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31ac9a9d0c14c35499a71a1c266cbff5, type: 3}
+  m_Name: NPC_Dialogue_Eleonore
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogueData
+  NpcName: Eleonore
+  Level1Dialogues:
+  - It's just one bet, right? Don't overthink it. Dive in and feel the rush
+  - The first step is always the cheapest. Don't worry about the total cost yet
+  GoodProgressDialogues:
+  - Why so careful? That small gain is boring. Take a real risk and speed things
+    up!
+  - You're winning! The maze rewards confidence. Play like a winner, not a coward
+  BadProgressDialogues:
+  - Don't panic! You can't let the obsession win. You need a big win now to reset
+    your luck
+  - You need a quick fix of adrenaline. Go back to the minigames and get that high
+  NeutralProgressDialogues:
+  - 'You look hesitant. Remember why you started this: the thrill of the win'
+  - If you stop now, all your efforts will feel pointless. Keep the action going
+  AfterLevel1Win:
+  - You're already past the easy stuff. Go for the big multipliers! You deserve a
+    reward for surviving
+  - The risk threshold goes up with every level. Embrace the obsession; it's the
+    only way forward
+  WonBigPrize:
+  - You see? The risk paid off! Your system works! Time to double down before your
+    luck runs out
+  - That rush is the true prize. Forget the numbers; chase that feeling again and
+    again
+  FirstMinigameLoss:
+  - It was bad luck, nothing more. Don't let the house win; you must play again and
+    erase that failure
+  - Losing just means you haven't found the right strategy yet. The next one is the
+    winning one
+  SecondMinigameWin:
+  - Twice! You are better than the maze! Play smarter, bet bigger, secure your status
+  - Two wins is proof, not coincidence. Your next goal should be making it three
+    or four
+  TwoConsecutiveWins:
+  - This is your zone! That sense of invincibility is real. Don't insult your luck
+    by walking away
+  - You're not addicted; you're just successful! Stop talking about 'control' and
+    start maximizing
+  TwoConsecutiveLosses:
+  - Two failures? You can't end on a losing note! You have to win back what you lost
+    right now
+  - Are you going to let a small setback define you? Play one more; just one win
+    changes everything
+  PassedLevel7:
+  - You're too deep to quit now. Every resource is on the table. You must keep going
+    until the grand finale
+  - All that progress, all those gains... It means nothing if you don't keep risking
+    it all
+  CriticalStatusHit:
+  - So what? You bounced back before! The risk-takers live on the edge. You need
+    that pressure to thrive
+  - If you quit now, this is where your story ends. You must take a huge risk to
+    get back in the game
+  PurchasedOneArtifact:
+  - Spending money on trinkets. Do you really believe simple items can cheat death?
+  - It's not enough. You need more artifacts to truly guarantee your dominance
+  PurchasedTwoOrMoreArtifacts:
+  - See? You're building an unstoppable machine. The tools guarantee your success;
+    just keep playing
+  - You've invested too much to walk away. These purchases demand maximum usage

@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 0a8ec9d468e35f243b770bf3d028653e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1064269645707582241
+    second: Medieval Warrior_0
+  - first:
+      213: -4207463748543494144
+    second: Medieval Warrior_1
+  - first:
+      213: 507883513437992430
+    second: Medieval Warrior_2
+  - first:
+      213: -4652223304836927905
+    second: Medieval Warrior_3
+  - first:
+      213: 5927075659742672845
+    second: Medieval Warrior_4
+  - first:
+      213: -8435578330642683678
+    second: Medieval Warrior_5
+  - first:
+      213: -4373174271905148996
+    second: Medieval Warrior_6
+  - first:
+      213: -8164012664058325975
+    second: Medieval Warrior_7
+  - first:
+      213: -6998384392810039905
+    second: Medieval Warrior_8
+  - first:
+      213: -1310963220477555091
+    second: Medieval Warrior_9
+  - first:
+      213: 5831292956117011214
+    second: Medieval Warrior_10
+  - first:
+      213: -6599712465361084529
+    second: Medieval Warrior_11
+  - first:
+      213: 4696739622569898388
+    second: Medieval Warrior_12
+  - first:
+      213: 5793002964606320093
+    second: Medieval Warrior_13
+  - first:
+      213: -9137423359932964633
+    second: Medieval Warrior_14
+  - first:
+      213: 8095405988852150627
+    second: Medieval Warrior_15
+  - first:
+      213: -5459521472935921468
+    second: Medieval Warrior_16
+  - first:
+      213: -1178234989597229002
+    second: Medieval Warrior_17
+  - first:
+      213: 8983335217430565190
+    second: Medieval Warrior_18
+  - first:
+      213: -8568111851157478360
+    second: Medieval Warrior_19
+  - first:
+      213: 4098303849530387003
+    second: Medieval Warrior_20
+  - first:
+      213: 7211350747864295471
+    second: Medieval Warrior_21
+  - first:
+      213: -696645105643697563
+    second: Medieval Warrior_22
+  - first:
+      213: -7624922111536254647
+    second: Medieval Warrior_23
+  - first:
+      213: -8141803762529684004
+    second: Medieval Warrior_24
+  - first:
+      213: 7464746427087706069
+    second: Medieval Warrior_25
+  - first:
+      213: 100432412442687061
+    second: Medieval Warrior_26
+  - first:
+      213: -127462516332380867
+    second: Medieval Warrior_27
+  - first:
+      213: 6898705413879510213
+    second: Medieval Warrior_28
+  - first:
+      213: -3772329563591150666
+    second: Medieval Warrior_29
+  - first:
+      213: 2907160823217585585
+    second: Medieval Warrior_30
+  - first:
+      213: -4317126138550315901
+    second: Medieval Warrior_31
+  - first:
+      213: 6631902816293498280
+    second: Medieval Warrior_32
+  - first:
+      213: 2768901148367422282
+    second: Medieval Warrior_33
+  - first:
+      213: 1513530435580905185
+    second: Medieval Warrior_34
+  - first:
+      213: -7249861853923062045
+    second: Medieval Warrior_35
+  - first:
+      213: -4131247832044100745
+    second: Medieval Warrior_36
+  - first:
+      213: 8464816635402267969
+    second: Medieval Warrior_37
+  - first:
+      213: 6421929776680190103
+    second: Medieval Warrior_38
+  - first:
+      213: -445747271150874034
+    second: Medieval Warrior_39
+  - first:
+      213: -5743367970024977924
+    second: Medieval Warrior_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medieval Warrior_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 858
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b91a1aa9b05ce00800000000000000
+      internalID: 1064269645707582241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 858
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0084bb643061c95c0800000000000000
+      internalID: -4207463748543494144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_2
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 858
+        width: 99
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5bfb55d5d5c0700800000000000000
+      internalID: 507883513437992430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 858
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ea6638d8bff6fb0800000000000000
+      internalID: -4652223304836927905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 723
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc773d7d8e3314250800000000000000
+      internalID: 5927075659742672845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_5
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 723
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e86f0fa33eceea80800000000000000
+      internalID: -8435578330642683678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 723
+        width: 109
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf47367b2d5f43c0800000000000000
+      internalID: -4373174271905148996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_7
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 723
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9245301acb993be80800000000000000
+      internalID: -8164012664058325975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 588
+        width: 60
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f957be8497eb0ee90800000000000000
+      internalID: -6998384392810039905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 588
+        width: 51
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e45d195e58ecde0800000000000000
+      internalID: -1310963220477555091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 588
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b879e4c0aece050800000000000000
+      internalID: 5831292956117011214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_11
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 588
+        width: 105
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f5f62ca7c1964a0800000000000000
+      internalID: -6599712465361084529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_12
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 588
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f7c56dcb2e2140800000000000000
+      internalID: 4696739622569898388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 453
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddf420f081e46050800000000000000
+      internalID: 5793002964606320093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_14
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 453
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0e6d4cdd9513180800000000000000
+      internalID: -9137423359932964633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_15
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 453
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3613a160bd8a85070800000000000000
+      internalID: 8095405988852150627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_16
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 453
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8790a6522eb34b0800000000000000
+      internalID: -5459521472935921468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_17
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 453
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6300f1ff48116afe0800000000000000
+      internalID: -1178234989597229002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_18
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 453
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6419435d8c73bac70800000000000000
+      internalID: 8983335217430565190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_19
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 453
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824a1fbcaa3f71980800000000000000
+      internalID: -8568111851157478360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_20
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 453
+        width: 34
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aefdc23a910e830800000000000000
+      internalID: 4098303849530387003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_21
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 453
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28e23d3c4dd31460800000000000000
+      internalID: 7211350747864295471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_22
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 318
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ac797a7f40556f0800000000000000
+      internalID: -696645105643697563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_23
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 318
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9413cd5fcb5de2690800000000000000
+      internalID: -7624922111536254647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_24
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 318
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5ba777d90820f80800000000000000
+      internalID: -8141803762529684004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_25
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 183
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7dde4535b189760800000000000000
+      internalID: 7464746427087706069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_26
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 183
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556f49b3fbec46100800000000000000
+      internalID: 100432412442687061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_27
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 183
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3db4d744892b3ef0800000000000000
+      internalID: -127462516332380867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_28
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 183
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c43a54e5002dbf50800000000000000
+      internalID: 6898705413879510213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_29
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 183
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3f172af3ef5abc0800000000000000
+      internalID: -3772329563591150666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_30
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 183
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdf0dcad5f485820800000000000000
+      internalID: 2907160823217585585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_31
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 183
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384972d66ac7614c0800000000000000
+      internalID: -4317126138550315901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_32
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 183
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad261e5970490c50800000000000000
+      internalID: 6631902816293498280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_33
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 183
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a438c969cec1d6620800000000000000
+      internalID: 2768901148367422282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_34
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 183
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6ca8189e3210510800000000000000
+      internalID: 1513530435580905185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_35
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 48
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec2462e01536b90800000000000000
+      internalID: -7249861853923062045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_36
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 48
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773a8eb2cfbdaa6c0800000000000000
+      internalID: -4131247832044100745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_37
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 48
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d28f1a1e1197570800000000000000
+      internalID: 8464816635402267969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_38
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 48
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790c6876b174f1950800000000000000
+      internalID: 6421929776680190103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_39
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 48
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42d373f73360d9f0800000000000000
+      internalID: -445747271150874034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medieval Warrior_40
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 48
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf90e4cc2457b40b0800000000000000
+      internalID: -5743367970024977924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Medieval Warrior_0: 1064269645707582241
+      Medieval Warrior_1: -4207463748543494144
+      Medieval Warrior_10: 5831292956117011214
+      Medieval Warrior_11: -6599712465361084529
+      Medieval Warrior_12: 4696739622569898388
+      Medieval Warrior_13: 5793002964606320093
+      Medieval Warrior_14: -9137423359932964633
+      Medieval Warrior_15: 8095405988852150627
+      Medieval Warrior_16: -5459521472935921468
+      Medieval Warrior_17: -1178234989597229002
+      Medieval Warrior_18: 8983335217430565190
+      Medieval Warrior_19: -8568111851157478360
+      Medieval Warrior_2: 507883513437992430
+      Medieval Warrior_20: 4098303849530387003
+      Medieval Warrior_21: 7211350747864295471
+      Medieval Warrior_22: -696645105643697563
+      Medieval Warrior_23: -7624922111536254647
+      Medieval Warrior_24: -8141803762529684004
+      Medieval Warrior_25: 7464746427087706069
+      Medieval Warrior_26: 100432412442687061
+      Medieval Warrior_27: -127462516332380867
+      Medieval Warrior_28: 6898705413879510213
+      Medieval Warrior_29: -3772329563591150666
+      Medieval Warrior_3: -4652223304836927905
+      Medieval Warrior_30: 2907160823217585585
+      Medieval Warrior_31: -4317126138550315901
+      Medieval Warrior_32: 6631902816293498280
+      Medieval Warrior_33: 2768901148367422282
+      Medieval Warrior_34: 1513530435580905185
+      Medieval Warrior_35: -7249861853923062045
+      Medieval Warrior_36: -4131247832044100745
+      Medieval Warrior_37: 8464816635402267969
+      Medieval Warrior_38: 6421929776680190103
+      Medieval Warrior_39: -445747271150874034
+      Medieval Warrior_4: 5927075659742672845
+      Medieval Warrior_40: -5743367970024977924
+      Medieval Warrior_5: -8435578330642683678
+      Medieval Warrior_6: -4373174271905148996
+      Medieval Warrior_7: -8164012664058325975
+      Medieval Warrior_8: -6998384392810039905
+      Medieval Warrior_9: -1310963220477555091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45231de32ecbb9c45848e28773f05e7e, type: 3}
+  m_Name: Adventurer
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  CharacterName: Adventurer
+  Description: Likes solving problems creatively and exploring deeper meanings
+  AnimatorController: {fileID: 9100000, guid: 8a7dd8ead27503a408c01966e7af36de, type: 2}
+  DefaultSprite: {fileID: -7336558010007070346, guid: b697646ecd613a0409775537f94899ea, type: 3}
+  Scale: {x: 3, y: 3, z: 1}
+  LinkedPersona: {fileID: 11400000, guid: 2bcf0ef3207a1504d8f835b6d0e85be8, type: 2}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1db7e4d1347c1d049869485868825945, type: 3}
+  m_Name: WarriorProfile
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaProfile
+  personaName: Default Persona
+  description: The samurai approaches life as an elaborate game board, mastering
+    systems and chasing achievements.  Choose it if you love strategy, progress,
+    and digital adventures.
+  monsterAggressionMultiplier: 1
+  coinCollectionMultiplier: 1
+  healthPickupThreshold: 0.5
+  gamblingMechanicUsage: 1
+  riskSliderBetMultiplier: 1
+  prefersFrequentSaving: 1
+  prefersHighRiskStart: 0
+  coinObsessionGainMultiplier: 1

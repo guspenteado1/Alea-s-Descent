@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31ac9a9d0c14c35499a71a1c266cbff5, type: 3}
+  m_Name: NPC_Dialogue_Joanna
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogueData
+  NpcName: Joanna
+  Level1Dialogues:
+  - Notice the excitement? That feeling is the risk talking. Stay aware of it
+  - You control your moves, but control is harder in minigames. Remember your boundaries
+  GoodProgressDialogues:
+  - Your disciplined approach is working. Keep making measured decisions, not emotional
+    ones
+  - You're playing smart. Don't mistake this success for a sign that you need more
+    risk
+  BadProgressDialogues:
+  - Look at your resources. High Obsession and low Life mean your judgment is compromised.
+    Pause
+  - This is not a time for reckless gambles. You need to stabilize before you consider
+    any risk
+  NeutralProgressDialogues:
+  - Check your motivation. Are you playing to advance, or to feel the rush?
+  - Remember, the biggest wins are the ones you walk away from
+  AfterLevel1Win:
+  - You earned this progress. Don't let the temptation of high stakes jeopardize
+    what you've built
+  - A new level means new temptations. Choose safety over the adrenaline rush
+  WonBigPrize:
+  - 'That win felt great. Now, prove your control: bank your gains. Don''t chase
+    that feeling again'
+  - This is the crucial moment. A big win often leads to bigger, desperate losses.
+    Be disciplined
+  FirstMinigameLoss:
+  - A loss is just information. Don't let it trigger a 'must-win-it-back' response.
+    It's a trap
+  - How did that loss feel? Acknowledge the pain, but don't play to numb it. Step
+    away
+  SecondMinigameWin:
+  - You proved you can win. Focus on maintaining balance, not on extending the success
+  - Success shouldn't pressure you. Stop now, take the small victory, and protect
+    your resources
+  TwoConsecutiveWins:
+  - This high is fleeting. The true victory is stopping while you are ahead. Don't
+    give it back
+  - Winning streaks are a statistical illusion designed to keep you playing. Be smarter
+    than the odds
+  TwoConsecutiveLosses:
+  - It's time to pause. Consecutive losses signal a downward spiral. Seek help or
+    change your focus
+  - The urge to recover losses ('chasing') is the most dangerous trap. Accept the
+    losses and stabilize
+  PassedLevel7:
+  - 'You''ve gone further than most. Now, ask: are you still playing because you
+    want to, or because you have to?'
+  - Your ability to persevere is clear. Direct that strength to self-control, not
+    reckless pursuit
+  CriticalStatusHit:
+  - Look at your Life and Obsession. This is what happens when adrenaline replaces
+    judgment. Heal before you risk again
+  - This critical state is a wake-up call. Don't ignore the warning signs in your
+    pursuit of a quick fix
+  PurchasedOneArtifact:
+  - This tool helps, but no artifact can replace self-awareness. Strategy before
+    shortcuts
+  - You've made a tactical purchase. Now use it to reduce risk, not justify more
+  PurchasedTwoOrMoreArtifacts:
+  - Your workshop is impressive! These artifacts will multiply your potential tenfold!
+  - Don't let these items give you a false sense of security. You still choose the
+    risks

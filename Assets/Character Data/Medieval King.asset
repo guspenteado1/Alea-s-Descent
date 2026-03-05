@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45231de32ecbb9c45848e28773f05e7e, type: 3}
+  m_Name: Medieval King
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  CharacterName: Medieval King
+  Description: The king  is motivated by curiosity and a zest for social connection.
+    He brings lightness to every challenge and always chooses well-being.
+  AnimatorController: {fileID: 9100000, guid: 6f4bd8917f04e0541b0c3028e2eb4036, type: 2}
+  DefaultSprite: {fileID: -5124665346745786778, guid: adb6d82ecb4f6494c8bc21839f5ee08a, type: 3}
+  Scale: {x: 1.75, y: 1.75, z: 1}
+  LinkedPersona: {fileID: 11400000, guid: 2bac45b33c599ae43bf1cd89efabcbf4, type: 2}

@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd">
+    <ui:VisualElement name="WorkshopItemTemplate" style="flex-direction: row; background-color: rgba(50, 50, 50, 0.9); border-width: 1px; border-color: rgb(0, 255, 255); margin: 5px; padding: 3px; align-items: center; width: 99%; box-sizing: border-box;"> 
+        
+        <ui:VisualElement name="ArtifactSprite" style="width: 80px; height: 80px; background-color: rgba(0, 0, 0, 0); margin-right: 15px; border-width: 1px; border-color: rgb(255, 255, 255); background-size: contain; min-width: 80px; flex-shrink: 0;"/> 
+        
+        <ui:VisualElement style="flex-grow: 1; flex-shrink: 1; margin-right: 10px; justify-content: center;">
+            <ui:Label text="Artifact Name" name="ArtifactName" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); color: rgb(255, 255, 255); font-size: 16px; margin-bottom: 5px;"/>
+            <ui:Label text="Artifact Description" name="ArtifactDescription" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); color: rgb(180, 180, 180); font-size: 14px; white-space: normal;"/>
+        </ui:VisualElement>
+        
+        <ui:VisualElement style="flex-direction: row; align-items: center; flex-shrink: 0; min-width: 160px; justify-content: flex-end;"> 
+            <ui:Label text="Cost: 100" name="ArtifactCost" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); color: rgb(255, 255, 0); font-size: 14px; margin-right: 10px; white-space: nowrap;"/>
+            <ui:Button text="BUY" name="BuyButton" style="width: 100px; height: 40px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); font-size: 12px; background-color: rgb(0, 255, 0);"/>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

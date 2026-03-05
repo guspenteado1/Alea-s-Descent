@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 98b80a040b8ca88448618167b15d7b2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2032343746175143210
+    second: HeroKnight2_0
+  - first:
+      213: -479549772146491011
+    second: HeroKnight2_1
+  - first:
+      213: 1392286968499815701
+    second: HeroKnight2_2
+  - first:
+      213: -7601016321699297796
+    second: HeroKnight2_3
+  - first:
+      213: -8251543381260675270
+    second: HeroKnight2_4
+  - first:
+      213: -8375201785462115118
+    second: HeroKnight2_5
+  - first:
+      213: -6706902086565276445
+    second: HeroKnight2_6
+  - first:
+      213: -5142325056255222905
+    second: HeroKnight2_7
+  - first:
+      213: -1787419409163302241
+    second: HeroKnight2_8
+  - first:
+      213: -2468246217243084750
+    second: HeroKnight2_9
+  - first:
+      213: 4926552745636705106
+    second: HeroKnight2_10
+  - first:
+      213: 819648320882614988
+    second: HeroKnight2_11
+  - first:
+      213: -4630033240959277846
+    second: HeroKnight2_12
+  - first:
+      213: -2662134925911405611
+    second: HeroKnight2_13
+  - first:
+      213: 15979788491687203
+    second: HeroKnight2_14
+  - first:
+      213: -7448686411932403620
+    second: HeroKnight2_15
+  - first:
+      213: 3663843026669865709
+    second: HeroKnight2_16
+  - first:
+      213: -5279984018412032847
+    second: HeroKnight2_17
+  - first:
+      213: -2344560405859047214
+    second: HeroKnight2_18
+  - first:
+      213: 7616705253839335751
+    second: HeroKnight2_19
+  - first:
+      213: 824743274251703762
+    second: HeroKnight2_20
+  - first:
+      213: 9147362448122805828
+    second: HeroKnight2_21
+  - first:
+      213: 8805791746622622810
+    second: HeroKnight2_22
+  - first:
+      213: -1244614650966434993
+    second: HeroKnight2_23
+  - first:
+      213: 3947165468638967207
+    second: HeroKnight2_24
+  - first:
+      213: 4163731438587109947
+    second: HeroKnight2_25
+  - first:
+      213: -100820748350145766
+    second: HeroKnight2_26
+  - first:
+      213: 2391121335006037891
+    second: HeroKnight2_27
+  - first:
+      213: -7975741890747511679
+    second: HeroKnight2_28
+  - first:
+      213: -6355688111882584825
+    second: HeroKnight2_29
+  - first:
+      213: 4957996871337290951
+    second: HeroKnight2_30
+  - first:
+      213: -7566713849961248110
+    second: HeroKnight2_31
+  - first:
+      213: 5874462350256540844
+    second: HeroKnight2_32
+  - first:
+      213: -7116981886483469715
+    second: HeroKnight2_33
+  - first:
+      213: -5518173756041857071
+    second: HeroKnight2_34
+  - first:
+      213: 2253977833022047722
+    second: HeroKnight2_35
+  - first:
+      213: 7554257578558079767
+    second: HeroKnight2_36
+  - first:
+      213: 7668611110340943502
+    second: HeroKnight2_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeroKnight2_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 616
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d27eb3712aabc3e0800000000000000
+      internalID: -2032343746175143210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_1
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 616
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71c613e50c4859f0800000000000000
+      internalID: -479549772146491011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 616
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51546d60f95625310800000000000000
+      internalID: 1392286968499815701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 616
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5ca256de3c38690800000000000000
+      internalID: -7601016321699297796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_4
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 616
+        width: 88
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a375b376301ac7d80800000000000000
+      internalID: -8251543381260675270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_5
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 616
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4305f895e45cb80800000000000000
+      internalID: -8375201785462115118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 476
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e453f2461c4ce2a0800000000000000
+      internalID: -6706902086565276445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_7
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 476
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b11564b9ac2a8b0800000000000000
+      internalID: -5142325056255222905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_8
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 476
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ace2c748fc137e0800000000000000
+      internalID: -1787419409163302241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 476
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238360b84270fbdd0800000000000000
+      internalID: -2468246217243084750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_10
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 476
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253b6e2ce91ae5440800000000000000
+      internalID: 4926552745636705106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_11
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 476
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc224fe1ec9ff5b00800000000000000
+      internalID: 819648320882614988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_12
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 476
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae42f5e5c41debfb0800000000000000
+      internalID: -4630033240959277846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_13
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 476
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbc3e4b3623e0bd0800000000000000
+      internalID: -2662134925911405611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_14
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 476
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32502a07885c83000800000000000000
+      internalID: 15979788491687203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_15
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 336
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c587d755c23f0a890800000000000000
+      internalID: -7448686411932403620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_16
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 336
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea037522d598d230800000000000000
+      internalID: 3663843026669865709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_17
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 336
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcafc2828ab9b6b0800000000000000
+      internalID: -5279984018412032847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_18
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 336
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8635e9bb2767fd0800000000000000
+      internalID: -2344560405859047214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_19
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 336
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741f1f5c219f3b960800000000000000
+      internalID: 7616705253839335751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_20
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 336
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d55aa463a3127b00800000000000000
+      internalID: 824743274251703762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_21
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 336
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e7b188ea5f1fe70800000000000000
+      internalID: 9147362448122805828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_22
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 336
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c028f30f4743a70800000000000000
+      internalID: 8805791746622622810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_23
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 336
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b16e6b19d3abee0800000000000000
+      internalID: -1244614650966434993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_24
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 336
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5f9eba41627c630800000000000000
+      internalID: 3947165468638967207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_25
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 336
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b326c19deab88c930800000000000000
+      internalID: 4163731438587109947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_26
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 196
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bb9944010d99ef0800000000000000
+      internalID: -100820748350145766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_27
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 204
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38784eb7f28fe2120800000000000000
+      internalID: 2391121335006037891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_28
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 198
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ccac5f109705190800000000000000
+      internalID: -7975741890747511679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_29
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 196
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db01c065f0cc7a0800000000000000
+      internalID: -6355688111882584825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_30
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 196
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccae89c2e75ec440800000000000000
+      internalID: 4957996871337290951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_31
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 200
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a0808f7d1adf690800000000000000
+      internalID: -7566713849961248110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_32
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 197
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac82712268468150800000000000000
+      internalID: 5874462350256540844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_33
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 196
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a634f7ea66b3d90800000000000000
+      internalID: -7116981886483469715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_34
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 56
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7fd3694328b63b0800000000000000
+      internalID: -5518173756041857071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_35
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 56
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae542e4a5ecb74f10800000000000000
+      internalID: 2253977833022047722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_36
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 56
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713c1c75e3d16d860800000000000000
+      internalID: 7554257578558079767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroKnight2_37
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 56
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e5c70cc216c6a60800000000000000
+      internalID: 7668611110340943502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeroKnight2_0: -2032343746175143210
+      HeroKnight2_1: -479549772146491011
+      HeroKnight2_10: 4926552745636705106
+      HeroKnight2_11: 819648320882614988
+      HeroKnight2_12: -4630033240959277846
+      HeroKnight2_13: -2662134925911405611
+      HeroKnight2_14: 15979788491687203
+      HeroKnight2_15: -7448686411932403620
+      HeroKnight2_16: 3663843026669865709
+      HeroKnight2_17: -5279984018412032847
+      HeroKnight2_18: -2344560405859047214
+      HeroKnight2_19: 7616705253839335751
+      HeroKnight2_2: 1392286968499815701
+      HeroKnight2_20: 824743274251703762
+      HeroKnight2_21: 9147362448122805828
+      HeroKnight2_22: 8805791746622622810
+      HeroKnight2_23: -1244614650966434993
+      HeroKnight2_24: 3947165468638967207
+      HeroKnight2_25: 4163731438587109947
+      HeroKnight2_26: -100820748350145766
+      HeroKnight2_27: 2391121335006037891
+      HeroKnight2_28: -7975741890747511679
+      HeroKnight2_29: -6355688111882584825
+      HeroKnight2_3: -7601016321699297796
+      HeroKnight2_30: 4957996871337290951
+      HeroKnight2_31: -7566713849961248110
+      HeroKnight2_32: 5874462350256540844
+      HeroKnight2_33: -7116981886483469715
+      HeroKnight2_34: -5518173756041857071
+      HeroKnight2_35: 2253977833022047722
+      HeroKnight2_36: 7554257578558079767
+      HeroKnight2_37: 7668611110340943502
+      HeroKnight2_4: -8251543381260675270
+      HeroKnight2_5: -8375201785462115118
+      HeroKnight2_6: -6706902086565276445
+      HeroKnight2_7: -5142325056255222905
+      HeroKnight2_8: -1787419409163302241
+      HeroKnight2_9: -2468246217243084750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="PotionStatusItem" style="background-color: rgba(30, 30, 30, 0.8); border-width: 2px; border-color: rgb(255, 255, 0); padding: 10px; min-width: 200px; max-width: 300px; -unity-text-align: middle-center; margin-top: 5px;">
+        <ui:Label text="Effect!" name="PotionEffectLabel" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); color: rgb(255, 255, 0); font-size: 16px; -unity-text-align: middle-center; white-space: normal;" />
+        <ui:Label text="0:30" name="PotionTimerLabel" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P-Regular.ttf?fileID=12800000&amp;guid=b284a6525342f44599e9ce79e37c2d61&amp;type=3#PressStart2P-Regular&quot;); color: rgb(255, 255, 255); font-size: 14px; margin-top: 5px; -unity-text-align: middle-center;" />
+    </ui:VisualElement>
+</ui:UXML>

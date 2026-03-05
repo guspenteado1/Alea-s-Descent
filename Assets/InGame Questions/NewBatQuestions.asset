@@ -1,0 +1,338 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f9a8b8acc26cbc4e9658ed96d2ea092, type: 3}
+  m_Name: NewBatQuestions
+  m_EditorClassIdentifier: Assembly-CSharp::BatQuestionProfile
+  Questions:
+  - QuestionText: Do you prefer taking the scenic route over the safe shortcut?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1.5
+      CoinCollection: 2
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 1.5
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 1
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 0.8
+  - QuestionText: "Would you open a locked door just to see what\u2019s behind it?"
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 1
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1.5
+      CoinObsessionGain: 1.5
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.5
+      HealthPickupThreshold: 1.5
+      GamblingMechanicUsage: 0.5
+      RiskSliderBet: 1
+      CoinObsessionGain: 0.5
+  - QuestionText: Do you think uncertainty makes life more exciting?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 1
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1.5
+      CoinObsessionGain: 1.5
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.5
+      HealthPickupThreshold: 1.5
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 0
+      CoinObsessionGain: 0.5
+  - QuestionText: Is chasing the unknown better than standing still?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 1
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 2
+      CoinObsessionGain: 2
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 1
+      HealthPickupThreshold: 1.5
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 0
+  - QuestionText: Do you believe that risk is the price of freedom?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 1
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 2
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 0.5
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.5
+      RiskSliderBet: 0.2
+      CoinObsessionGain: 0.5
+  - QuestionText: "Would you dive into deep waters without knowing what\u2019s below?"
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 1
+      CoinObsessionGain: 2
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.8
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 0.5
+  - QuestionText: Do you think the thrill matters more than the outcome?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 0.8
+      GamblingMechanicUsage: 1.5
+      RiskSliderBet: 2
+      CoinObsessionGain: 1.5
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 0.5
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 0.5
+      CoinObsessionGain: 0.8
+  - QuestionText: Would you follow a path even if it fades into the fog?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 1.5
+      RiskSliderBet: 1.5
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 0.8
+      HealthPickupThreshold: 0.2
+      GamblingMechanicUsage: 0.8
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 0.5
+  - QuestionText: Do you believe every turn hides an opportunity?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 1.5
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 1.5
+      CoinCollection: 1
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 1
+      CoinObsessionGain: 0.5
+  - QuestionText: Is the unknown more tempting than the familiar?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1.5
+      CoinCollection: 2
+      HealthPickupThreshold: 0.8
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 1
+      CoinCollection: 0.8
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.5
+      RiskSliderBet: 0.5
+      CoinObsessionGain: 1
+  - QuestionText: Would you keep going even if the ground feels shaky?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 2
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 0.5
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.8
+      RiskSliderBet: 1
+      CoinObsessionGain: 0.8
+  - QuestionText: Do you think chance shapes destiny more than choice?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1.5
+      CoinCollection: 2
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 2
+      RiskSliderBet: 2
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.8
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 0.2
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+  - QuestionText: Do you always check your phone before the sun rises?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1.2
+      CoinCollection: 1.2
+      HealthPickupThreshold: 1.2
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1
+      CoinObsessionGain: 1.2
+    NegativeOutcome:
+      MonsterAggression: 1
+      CoinCollection: 0.8
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 0.8
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+  - QuestionText: Would you skip a meal to finish what you started?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1.5
+      CoinCollection: 1.5
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1
+      CoinObsessionGain: 1.5
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 1
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.8
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 1
+  - QuestionText: Do you feel restless when nothing happens?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 2
+      CoinCollection: 1.5
+      HealthPickupThreshold: 0.8
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 1
+      CoinCollection: 0.5
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.5
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+  - QuestionText: Is escaping reality better than facing it?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 0.5
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1.2
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.8
+      CoinCollection: 0.8
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+  - QuestionText: Do you often push limits just to feel alive?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 2
+      CoinCollection: 1.5
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 1.5
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.5
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 0.8
+      RiskSliderBet: 0.8
+      CoinObsessionGain: 1
+  - QuestionText: Would you trade sleep for one more thrill?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 2
+      HealthPickupThreshold: 1
+      GamblingMechanicUsage: 1.5
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 0.8
+      HealthPickupThreshold: 1.5
+      GamblingMechanicUsage: 0.6
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
+  - QuestionText: Do you think happiness fades too quickly?
+    OptionPositiveText: Yes
+    OptionNegativeText: No
+    PositiveOutcome:
+      MonsterAggression: 1
+      CoinCollection: 1
+      HealthPickupThreshold: 0.8
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1.2
+      CoinObsessionGain: 1
+    NegativeOutcome:
+      MonsterAggression: 0.5
+      CoinCollection: 1
+      HealthPickupThreshold: 2
+      GamblingMechanicUsage: 1
+      RiskSliderBet: 1
+      CoinObsessionGain: 1
